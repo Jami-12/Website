@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body style="font-family: Nunito, sans-serif;" class="bg-black">
+
+    <!-- header Section -->
+
+    <header class="bg-white max-w-6xl m-auto rounded-3xl shadow-[0_4px_15px_rgba(255,255,255,0.8)] relative">
+        <div class="p-4 mt-4 border-[3px] rounded-3xl flex flex-wrap justify-between items-center gap-4">
+            <h1 class="text-3xl font-bold">Pixel Path</h1>
+
+            <div class="hidden md:flex gap-4 text-[16px]">
+                <a href="#" class="group relative text-black px-2 py-1">
+                    <span
+                        class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-black after:-translate-x-1/2 after:transition-all after:duration-300 group-hover:after:w-full">
+                        Products
+                    </span>
+                </a>
+                <a href="#" class="group relative text-black px-2 py-1">
+                    <span
+                        class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-black after:-translate-x-1/2 after:transition-all after:duration-300 group-hover:after:w-full">
+                        Customers
+                    </span>
+                </a>
+                <a href="#" class="group relative text-black px-2 py-1">
+                    <span
+                        class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-black after:-translate-x-1/2 after:transition-all after:duration-300 group-hover:after:w-full">
+                        Pricing
+                    </span>
+                </a>
+                <a href="#" class="group relative text-black px-2 py-1">
+                    <span
+                        class="relative after:content-[''] after:absolute after:left-1/2 after:bottom-0 after:w-0 after:h-[2px] after:bg-black after:-translate-x-1/2 after:transition-all after:duration-300 group-hover:after:w-full">
+                        Learn
+                    </span>
+                </a>
+            </div>
+
+            <div class="hidden md:block">
+                <button class="border-[1px] px-6 py-[.6rem] bg-black text-white rounded-2xl 
+                                transition-all duration-300 ease-in-out cursor-pointer
+                               hover:bg-white hover:text-black hover:scale-105 hover:shadow-lg">
+                    Login
+                </button>
+            </div>
+
+            <button id="menu-btn" class="md:hidden cursor-pointer">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="overlay" class="hidden fixed inset-0 bg-black/50 z-40"></div>
+
+        <div id="mobile-menu"
+            class="fixed top-1/2 left-1/2 w-80 bg-white p-8 flex flex-col gap-6 rounded-xl transform -translate-x-1/2 -translate-y-1/2 scale-0 transition-all duration-300 z-50 text-center">
+            <button id="close-btn" class="self-end text-2xl font-bold">&times;</button>
+            <a href="#" class="text-black text-lg font-semibold">Products</a>
+            <a href="#" class="text-black text-lg font-semibold">Customers</a>
+            <a href="#" class="text-black text-lg font-semibold">Pricing</a>
+            <a href="#" class="text-black text-lg font-semibold">Learn</a>
+            <button class="border-[1px] px-8 py-[.6rem] bg-black text-white rounded-2xl self-center">Login</button>
+        </div>
+    </header>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
